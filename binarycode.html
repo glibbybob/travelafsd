@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>$(function() {  // Add the hover() method for each box id  $('#b1').hover(    function(){$('#b1').css('background-color','black');},    function(){$('#b1').css('background-color','orange'); }   );  $('#b2').hover(    function(){$('#b2').css('background-color','black');},    function(){$('#b2').css('background-color','orange');}   );  $('#b3').hover(    function(){$('#b3').css('background-color','black');},    function(){$('#b3').css('background-color','orange');}   );  $('#b4').hover(    function(){$('#b4').css('background-color','black');},    function(){$('#b4').css('background-color','orange');  }   );  $('#b5').hover(    function(){$('#b5').css('background-color','black');},    function(){$('#b5').css('background-color','orange');}   );});</script>
+
+<style>
+.box{
+	border-radius:48px;
+	width:100px;
+	height:100px;
+	background-color:orange;
+	text-align:center;
+	display:inline-block;
+	margin-left:100px;
+}
+
+</style>
+</head>
+
+<body>
+<center><h1> Binary Cards</h1></center>
+
+<div class ='box' id='b1'><h1>16 </h1></div>
+<div class ='box' id='b2'><h1>8</h1></div>
+<div class ='box' id='b3'><h1>4</h1></div>
+<div class ='box' id='b4'><h1>2</h1></div>
+<div class ='box' id='b5'><h1>1</h1></div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+
+<head>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>$(function(){
+
+  $('.faq-list-item').click(function(){
+    var $answer = $(this).find('.answer');
+
+    if($answer.hasClass('open')) { 
+      $answer.removeClass('open');
+      // Use the slideUp() method to hide $answer
+      $answer.slideUp();
+      
+      // Find the <span> elements inside, then rewrite the content using the text() method
+      $(this).find('span').text('+');
+      
+    } else {
+      $answer.addClass('open'); 
+      // Use the slideDown() method to show $answer
+      $answer.slideDown();
+      $(this).find('span').text('-');
+      // Find the <span> elements inside, then rewrite the content using the text() method
+      
+      
+    }
+  });
+});</script>
+
+<style>
+.question {background-color: lightblue;opacity: 0.8;border: 2px solid grey;padding: 20px;}.answer {display: none;padding: 5px 0x;margin-bottom: 15px;}.faq-list-item {position: relative;margin: 10px;border-bottom: 1px solid blue;cursor: pointer;}.faq-list-item span {position: absolute;display: inline-block;top: 15px;right: 200px;font-size: 20px;}
+H1{
+   Color:blue;
+   Background-color:orange;
+}
+Body{
+    Background-color:green;
+
+}
+</style>
+</head>
+
+<body>
+<header>
+<h1  align=center> Welcome to Australia!</h1>
+<nav>
+<font size=5><ul><li><a href ="index.html">Home</a></li><li><a href ="cities.html">Cities</a></li><li><a href ="landmark.html">Landmarks</a></li>
+<li><a href ="feedbakc.html">Feedback</a></li></ul></font></nav></header>
+<h1>FAQ</h1><div class="question"><ul> <li class="faq-list-item"><h2>When is the best season to go to Australia?</h2><span>+</span><div class="answer"><p> Mainly summer and spring, as winter and autumn can be way too cold and rainy.</p></div></li><br><li class="faq-list-item"><h2> What is the best city in Australia?</h2><span>+</span><div class="answer"><p>Sydney and Melbourne are great for landmarks and a nice city life, Perth and Darwin are great for wild sightings, and Adelaide and other small places are a nice area to wind down after a busy trip</p></div></li><br><li class="faq-list-item"><h2>How old is Australia?</h2><span>+</span><div class="answer"><p>Made in 1901 so 125 years old.</p></div></li></ul></div>
+</body></html>
